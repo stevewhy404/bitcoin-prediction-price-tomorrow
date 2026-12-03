@@ -11,7 +11,7 @@ ENTRY = (
     "Bitcoin closes 6 December at $54,800. Today's 11% flush to $52,000 "
     "was panic over the NSA quantum warning, not a broken market: the "
     "August 2024 lows held and sellers are spent, so dip buyers lift it "
-    "toward $55,000 before the Fed decision. "
+    "to $54,800 ahead of the Fed decision. "
     "Wrong if it closes below $50,000."
 )
 
